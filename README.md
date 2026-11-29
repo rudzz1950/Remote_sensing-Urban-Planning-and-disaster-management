@@ -20,8 +20,8 @@ A powerful tool for detecting and segmenting buildings and trees in aerial/satel
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/Remote_sensing.git
-cd Remote_sensing
+git clone https://github.com/rudzz1950/Remote_sensing-Urban-Planning-and-disaster-management.git
+cd Remote_sensing-Urban-Planning-and-disaster-management
 
 # Create and activate virtual environment (recommended)
 python -m venv venv
